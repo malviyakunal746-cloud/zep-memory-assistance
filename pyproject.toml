@@ -1,0 +1,13 @@
+[project]
+name = "autogen-zep"
+version = "0.3.0"
+description = "Persistent-memory agent team with login, tools and local Ollama models."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ag2[ollama]>=0.9,<1.0",
+    "ddgs>=9.0",
+    "ollama>=0.4.8",
+    "streamlit>=1.44.1",
+    "zep-cloud>=2.11,<3",
+]
